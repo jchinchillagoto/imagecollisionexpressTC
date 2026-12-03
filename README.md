@@ -4,8 +4,9 @@ Effective Date: December 3, 2026
 By opting in to receive SMS messages from Image Collision Express, you agree to receive customer care messages.
 
 Message frequency: Message frequency may vary. On average, 1-2 messages per month.
-Privacy: Please review our Privacy Policy at https://github.com/jchinchillagoto/imagecollisionexpressPP
-You can opt out of SMS messages at any time by replying STOP.
+Help: Reply HELP for assistance.
+Opt-out: Reply STOP to cancel at any time.
+Privacy Policy: https://github.com/jchinchillagoto/imagecollisionexpressPP
 
 Business Information
 
